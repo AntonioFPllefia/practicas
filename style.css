@@ -1,0 +1,112 @@
+body{
+    margin: 0;
+    width: 100%;
+    font-family: arial, sans-serif;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1038px;
+    height: 65px;
+    margin: 0 auto;
+
+}
+
+header h1{
+    font-size: 20px;
+}
+
+
+header nav ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.button1{
+    width: 92px;
+    height: 42px;
+    border-radius: 6px;
+    border: 2px solid #2F80ED;
+    color: #2F80ED;
+    background-color: #FFFFFF;
+}
+
+.button2{
+    background-color: #2F80ED;
+    color: #FFFFFF;
+    width: 82px;
+    height: 40px;
+    border-radius: 6px;
+}
+
+.travel-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 1038px;
+    margin: 0 auto;
+}
+
+.main-image{
+    width: 1240px;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+.image-title{
+    display: flex;
+    justify-content: center;
+    width: 610px;
+    height: 38px;
+    top: 200px;
+    padding-left: 220px;
+    z-index: 2;
+    position: absolute;
+    color: #FFFFFF;
+}
+
+.text-image{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width: 650px;
+    height: 56px;
+    top: 270px;
+    padding-left: 220px;
+    z-index: 2;
+    position: absolute;
+    color: #FFFFFF;
+}
+
+.travel-search-bar{
+    width: 1030px;
+    height: 64px;
+    top: 530px;
+    left: 685px;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    z-index: 3;
+    position: absolute;
+}
+
+.input-function{
+    width: 260px;
+    height: 43px;
+    border-radius: 4px;
+    background-color: #F2F2F2F2;
+}
