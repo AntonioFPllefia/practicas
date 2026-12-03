@@ -82,8 +82,6 @@ header nav ul{
 
 .text-image{
     display: flex;
-    justify-content: center;
-    text-align: center;
     width: 650px;
     height: 56px;
     top: 270px;
@@ -94,6 +92,8 @@ header nav ul{
 }
 
 .travel-search-bar{
+    display: flex;
+    align-items: center;
     width: 1030px;
     height: 64px;
     top: 530px;
@@ -102,11 +102,62 @@ header nav ul{
     border-radius: 6px;
     z-index: 3;
     position: absolute;
+    gap: 10px;
+    padding: 10px;
 }
 
-.input-function{
+.input-function-location{
+    background-color: #F2F2F2F2;
     width: 260px;
     height: 43px;
+    top: 558px;
+    left: 217px;
+    border-radius: 4px;
+    gap: 10px;
+}
+
+.input-function-date{
+    width: 170px;
+    height: 43px;
+    top: 558px;
+    left: 448px;
     border-radius: 4px;
     background-color: #F2F2F2F2;
+}
+
+.input-function-date2{
+    width: 170px;
+    height: 43px;
+    top: 558px;
+    left: 671px;
+    border-radius: 4px;
+    gap: 10px;
+    background-color: #F2F2F2F2;
+}
+
+.input-function-guests{
+    width: 210px;
+    height: 43px;
+    top: 558px;
+    left: 853px;
+    border-radius: 4px;
+    background-color: #F2F2F2F2;
+}
+
+.button3{
+    width: 148px;
+    height: 44px;
+    background-color: #2F80ED;
+    color: #FFFFFF;
+    border-radius: 6px;
+}
+
+.info-text{
+    width: 1240px;
+    height: 72px;
+    top: 662px;
+    left: 100px;
+    border-radius: 8px;
+    background-color: #FCEFCA;
+    font-size: 16px;
 }
